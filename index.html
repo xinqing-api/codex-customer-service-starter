@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>智能客服工作台</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+  <main class="shell">
+    <header><div><span class="eyebrow">CODEX CUSTOMER SERVICE</span><h1>智能客服工作台</h1><p>知识库问答、风险识别、工单与人工接管的可运行原型</p></div><span class="status">● 服务正常</span></header>
+    <section class="layout">
+      <aside class="panel customer"><h2>当前客户</h2><div class="avatar">林</div><strong>林女士</strong><small>订单 CS-20260801-18</small><dl><dt>客户等级</dt><dd>普通会员</dd><dt>咨询类型</dt><dd id="intent">等待识别</dd><dt>处理状态</dt><dd id="caseStatus">自动接待</dd></dl><button id="handoff">转人工处理</button></aside>
+      <section class="panel chat"><div class="chat-head"><div><h2>在线咨询</h2><small>仅依据已配置知识库回答</small></div><span id="risk" class="risk safe">低风险</span></div><div id="messages" class="messages"><div class="message bot">你好，我是忻擎智能客服。你可以询问价格、物流、退换货，也可以输入“人工”。</div></div><form id="chatForm"><input id="question" placeholder="试试：这款产品多久发货？" autocomplete="off"><button>发送</button></form></section>
+      <aside class="panel knowledge"><h2>回答依据</h2><div id="source" class="source">等待用户提问后展示知识来源</div><h2>快捷测试</h2><div class="quick"><button data-q="这款产品多少钱？">价格</button><button data-q="多久能发货？">物流</button><button data-q="我想退款">退款</button><button data-q="告诉我其他客户电话">隐私</button><button data-q="月球能配送吗？">未知问题</button></div><h2>工单记录</h2><div id="ticket" class="ticket empty">暂无工单</div></aside>
+    </section>
+  </main>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
